@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NESB Math Jeopardy</title>
+  <meta name="description" content="Jeopardy-style review for AP Calculus BC, Analysis 1B, and competition statistics & probability.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230b2a7a'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='%23f2c14e' font-family='Georgia,serif' font-weight='700'>&#8721;</text></svg>">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="js/questions.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">&#8721;</div>
+      <div>
+        <h1>NESB Math Jeopardy</h1>
+        <p class="sub">Calc BC · Analysis 1B · Stats &amp; Probability</p>
+      </div>
+    </div>
+    <div class="mode" role="group" aria-label="Mode">
+      <button type="button" data-mode="game">Game</button>
+      <button type="button" data-mode="study">Study</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Choose a board"></nav>
+
+  <section class="intro" id="intro"></section>
+  <section class="teams" id="teams" aria-label="Teams and scores"></section>
+
+  <main id="main"></main>
+
+  <details class="howto">
+    <summary>How to use this site</summary>
+    <div class="howto-body">
+      <p><b>Game mode:</b> Pick a board, add teams, and click a dollar value. Read the clue aloud, start the timer, and let teams work it out on paper. Use <b>Hint</b> if everyone is stuck. <b>Reveal answer</b> shows the answer and a worked solution. Walk through it together before you move on. Then award points with ✓ or take them away with ✗. Each board hides one Daily Double. Finish with Final Jeopardy.</p>
+      <p><b>Study mode:</b> Every clue on the board as a flashcard. Try it, check the solution, then mark it <b>Got it</b> or <b>Review again</b>. Filter to "Needs review" to drill only the ones you missed. Your marks are saved in this browser.</p>
+      <p><b>Mixed:</b> Two random categories from each subject. Hit "New mix" for a fresh board.</p>
+      <p class="muted">Tip: the 100–200 clues check core skills, 300–400 are typical test questions, and 500s are competition-level or common-trap questions.</p>
+    </div>
+  </details>
+
+  <footer class="foot">Made for NESB math competition practice.</footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="panel" role="dialog" aria-modal="true" aria-labelledby="m-title">
+      <button type="button" class="x" id="modalClose" aria-label="Close">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+</body>
+</html>
